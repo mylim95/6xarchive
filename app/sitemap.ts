@@ -20,6 +20,9 @@ const publicRoutes = [
   "/hbc/pixel-apes",
   "/hbc/pixel-apes/cutly",
   "/hbc/wanderland",
+  "/mac",
+  "/mac/journal",
+  "/mac/journal/2027-01",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
