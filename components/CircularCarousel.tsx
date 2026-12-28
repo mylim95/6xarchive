@@ -1,7 +1,7 @@
 // @ts-nocheck
 'use client';
 
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 
 import './CircularCarousel.css';
 
@@ -157,6 +157,36 @@ const CircularCarousel = ({
   onItemClick,
   className = '',
   style
+}: {
+  items?: Array<{ character?: string; title?: string; alt?: string; year?: string; calendarYear?: number; href?: string; [key: string]: unknown }>;
+  preset?: string;
+  intro?: string;
+  cardWidth?: number;
+  aspectRatio?: number;
+  gap?: number;
+  curve?: number;
+  tilt?: number;
+  perspective?: number;
+  autoplay?: string | boolean;
+  speed?: number;
+  interval?: number;
+  direction?: string;
+  draggable?: boolean;
+  momentum?: number;
+  snap?: boolean;
+  pauseOnHover?: boolean;
+  focusOnClick?: boolean;
+  parallax?: number;
+  stretch?: number;
+  depthFade?: number;
+  fadeColor?: string;
+  innerShade?: number;
+  cornerRadius?: number;
+  captions?: boolean;
+  onChange?: (...args: unknown[]) => void;
+  onItemClick?: (...args: unknown[]) => void;
+  className?: string;
+  style?: CSSProperties;
 }) => {
   const incoming = items && items.length ? items : DEFAULT_ITEMS;
   const [list, setList] = useState(incoming);
